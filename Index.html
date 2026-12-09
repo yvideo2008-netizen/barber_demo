@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Барбершоп «Консулъ» — Симферополь</title>
+<meta name="description" content="Барбершоп «Консулъ», Симферополь, ул. Пушкина, 7. Мужские стрижки, моделирование бороды, классическое бритьё. Запись по телефону или в Telegram.">
+<style>
+:root{
+  --paper:#f4efe6; --white:#fbf8f2; --ink:#201d19; --soft:#6b6459;
+  --red:#a3372e; --blue:#2e4e7e; --line:#d8d0c2; --ok:#2e6b45;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:16px/1.65 Arial,Helvetica,sans-serif;overflow-x:hidden}
+::selection{background:var(--red);color:#fff}
+a{color:inherit}
+img,svg{display:block;max-width:100%}
+.wrap{max-width:960px;margin:0 auto;padding:0 22px}
+h1,h2,h3,.serif{font-family:Georgia,'Times New Roman',serif;font-weight:700}
+small{color:var(--soft)}
+::-webkit-scrollbar{width:10px;height:9px}
+::-webkit-scrollbar-track{background:var(--paper)}
+::-webkit-scrollbar-thumb{background:var(--red);border:2px solid var(--paper);border-radius:2px}
+::-webkit-scrollbar-thumb:hover{background:var(--ink)}
+*{scrollbar-color:var(--red) var(--paper)}
+header{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:16px;padding:14px 0;flex-wrap:wrap}
+.bar .name{font-family:Georgia,serif;font-size:20px;font-weight:700;text-decoration:none}
+.bar .name i{color:var(--red);font-style:normal}
+.bar nav{margin-left:auto;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.bar nav a{text-decoration:none;font-size:14px;color:var(--soft);padding:4px 0;border-bottom:2px solid transparent}
+.bar nav a:hover{color:var(--ink)}
+.bar nav a.active{color:var(--ink);border-bottom-color:var(--red)}
+.bar .tel{font-weight:700;color:var(--ink);text-decoration:none;font-size:15px}
+.pole{height:8px;background:repeating-linear-gradient(-45deg,var(--red) 0 12px,var(--white) 12px 24px,var(--blue) 24px 36px,var(--white) 36px 48px)}
+section{scroll-margin-top:76px}
+.hero{padding:64px 0 40px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(30px,5vw,44px);line-height:1.2;margin-bottom:14px}
+.hero p{color:var(--soft);max-width:48ch;margin-bottom:22px}
+.hero .links{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 20px;border:2px solid var(--ink);background:var(--ink);color:var(--white);text-decoration:none;font-weight:700;font-size:14px;border-radius:2px;cursor:pointer}
+.btn:hover{background:var(--red);border-color:var(--red)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--white)}
+.doodle{justify-self:center}
+.doodle figcaption{color:var(--soft);font-size:13px;text-align:center;margin-top:8px}
+section{padding:52px 0}
+section.tight{padding:34px 0}
+h2{font-size:26px;margin-bottom:6px}
+.sub{color:var(--soft);margin-bottom:26px;font-size:15px}
+.prices{display:grid;grid-template-columns:1fr 1fr;gap:8px 48px}
+.prices h3{font-size:17px;color:var(--red);margin:14px 0 6px}
+.prow{display:flex;align-items:baseline;gap:8px;padding:7px 0;width:100%;background:none;border:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.prow .n{white-space:nowrap}
+.prow .dots{flex:1;border-bottom:2px dotted var(--line);transform:translateY(-4px)}
+.prow .p{font-weight:700;white-space:nowrap}
+.prow:hover .n{text-decoration:underline}
+.prow:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.note{margin-top:18px;font-size:14px;color:var(--soft)}
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:start}
+.about p{margin-bottom:12px}
+.pull{border-left:4px solid var(--red);padding:6px 0 6px 18px;font-family:Georgia,serif;font-size:20px;line-height:1.4;font-style:italic}
+.pull small{display:block;margin-top:8px;font-style:normal;font-family:Arial}
+.mrow{display:flex;gap:16px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.mrow:last-child{border-bottom:0}
+.ini{width:46px;height:46px;border-radius:50%;background:var(--white);border:2px solid var(--ink);display:grid;place-items:center;font-family:Georgia,serif;font-weight:700;font-size:18px;flex:none}
+.mrow b{font-size:17px}
+.mrow .role{color:var(--soft);font-size:13px}
+.mrow .yrs{margin-left:auto;color:var(--soft);font-size:13px;white-space:nowrap}
+.reviews{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.rev{background:var(--white);border:1px solid var(--line);padding:20px 22px}
+.rev p{font-size:15px;margin-bottom:12px}
+.rev .who{font-family:Georgia,serif;font-weight:700;color:var(--red);font-size:16px}
+.rev small{display:block}
+.visit{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+dl.info div{display:flex;gap:12px;padding:9px 0;border-bottom:1px dotted var(--line)}
+dl.info dt{width:80px;color:var(--soft);font-size:13px;flex:none}
+dl.info dd{font-weight:700}
+.open{display:inline-block;margin-top:10px;font-size:13px;font-weight:700}
+.open.yes{color:var(--ok)}.open.no{color:var(--red)}
+form{background:var(--white);border:1px solid var(--line);padding:24px}
+form h3{font-size:19px;margin-bottom:4px}
+form .fs{color:var(--soft);font-size:13px;margin-bottom:18px}
+label{display:block;font-size:12px;color:var(--soft);margin:12px 0 4px;text-transform:uppercase;letter-spacing:.5px}
+input,select,textarea{width:100%;background:transparent;border:0;border-bottom:2px solid var(--ink);padding:8px 2px;font:15px Arial;color:var(--ink);border-radius:0}
+input:focus,select:focus,textarea:focus{outline:none;border-bottom-color:var(--red)}
+select{appearance:none;-webkit-appearance:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23201d19' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 4px center;padding-right:26px}
+.err{display:none;color:var(--red);font-size:12px;margin-top:4px}
+.bad input{border-bottom-color:var(--red)}
+.bad .err{display:block}
+.consent{display:flex;gap:9px;align-items:flex-start;margin:16px 0;font-size:13px;color:var(--soft);text-transform:none;letter-spacing:0}
+.consent input{width:auto;border:0;margin-top:3px}
+form .btn{width:100%;text-align:center;border:0}
+.ok{display:none}
+.ok.show{display:block}
+.ok .sum{background:var(--paper);border:1px dashed var(--ink);padding:14px;font:13px/1.8 'Courier New',monospace;white-space:pre-wrap;margin:14px 0}
+.ok .row{display:flex;gap:10px;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--soft);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media (max-width:820px){
+  .hero,.about,.visit,.prices,.reviews{grid-template-columns:1fr}
+  .doodle{order:-1;max-width:220px}
+  .bar nav a.hide-m{display:none}
+  .mrow .yrs{display:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="name" href="#top">Консулъ<i>.</i></a>
+    <nav id="nav">
+      <a class="hide-m" href="#prices">Прайс-лист</a>
+      <a class="hide-m" href="#masters">Мастера</a>
+      <a class="hide-m" href="#reviews">Отзывы</a>
+      <a class="hide-m" href="#visit">Контакты</a>
+      <a class="tel" id="telTop" href="#">+7 (978) 000-07-07</a>
+    </nav>
+  </div>
+  <div class="pole"></div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div>
+      <h1>Мужские стрижки и классическое бритьё</h1>
+      <p>Барбершоп «Консулъ» работает в Симферополе с 2014 года. Стрижки, моделирование бороды, бритьё опасной бритвой. Фиксированные цены, запись по телефону или в Telegram.</p>
+      <div class="links">
+        <a class="btn" href="#visit">Записаться</a>
+        <a class="btn ghost" id="tgTop" href="#" target="_blank" rel="noopener">Написать в Telegram</a>
+      </div>
+    </div>
+    <figure class="doodle">
+      <svg viewBox="0 0 220 220" width="220" height="220" fill="none" stroke="#201d19" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-label="Барберское кресло">
+        <path d="M70 40 q40 -12 80 0 l-4 60 q-36 10 -72 0 Z" fill="#fbf8f2"/>
+        <path d="M74 100 q36 12 72 0 l6 26 q-42 12 -84 0 Z" fill="#a3372e" stroke="#201d19"/>
+        <path d="M64 126 q46 14 92 0"/>
+        <path d="M84 132 l-6 40 M136 132 l6 40"/>
+        <path d="M60 176 q50 14 100 0"/>
+        <path d="M110 176 l0 22 M92 198 q18 8 36 0"/>
+        <path d="M150 60 l34 -22 M150 74 l34 22" stroke="#2e4e7e"/>
+        <circle cx="188" cy="34" r="7" stroke="#2e4e7e"/>
+        <circle cx="188" cy="100" r="7" stroke="#2e4e7e"/>
+        <path d="M40 60 q-14 8 -12 24 M40 60 q14 8 12 24" stroke="#a3372e"/>
+      </svg>
+      <figcaption>ул. Пушкина, 7 · с 2014 года</figcaption>
+    </figure>
+  </div>
+
+  <section id="prices" class="tight">
+    <div class="wrap">
+      <h2>Прайс-лист</h2>
+      <p class="sub">Стоимость фиксирована и озвучивается до начала работы. Выберите услугу — она будет подставлена в форму записи.</p>
+      <div class="prices" id="priceList"></div>
+      <p class="note">Консультация по подбору услуги — бесплатно.</p>
+    </div>
+  </section>
+
+  <section class="tight">
+    <div class="wrap about">
+      <div>
+        <h2>О барбершопе</h2>
+        <p>В барбершопе работают четыре мастера, прошедшие обучение по единой методике. Мы не ограничиваем время стрижки: результат важнее скорости. Каждое рабочее место оборудовано зеркалом и профессиональным инструментом.</p>
+        <p>Бритьё выполняется опасной бритвой с предварительным распариванием горячим полотенцем. Лезвие одноразовое, вскрывается в присутствии клиента. Детские стрижки — с пяти лет.</p>
+      </div>
+      <blockquote class="pull">«Стригу так, чтобы форма держалась и через месяц.»<small>— Артур, старший мастер</small></blockquote>
+    </div>
+  </section>
+
+  <section id="masters" class="tight">
+    <div class="wrap">
+      <h2>Мастера</h2>
+      <p class="sub">Специализация и стаж каждого мастера.</p>
+      <div id="masterList"></div>
+    </div>
+  </section>
+
+  <section id="reviews" class="tight">
+    <div class="wrap">
+      <h2>Отзывы клиентов</h2>
+      <p class="sub">Отзывы посетителей из книги отзывов.</p>
+      <div class="reviews" id="revList"></div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap visit">
+      <div>
+        <h2>Контакты и режим работы</h2>
+        <dl class="info">
+          <div><dt>Адрес</dt><dd id="addr">Симферополь, ул. Пушкина, 7</dd></div>
+          <div><dt>Телефон</dt><dd><a id="telInfo" href="#">+7 (978) 000-07-07</a></dd></div>
+          <div><dt>Часы</dt><dd id="hours">Пн–Сб 10:00–20:00, Вс 10:00–18:00</dd></div>
+        </dl>
+        <span class="open" id="openState">…</span>
+        <p style="margin-top:16px"><a id="mapLink" href="#" target="_blank" rel="noopener">Открыть в Яндекс Картах →</a></p>
+        <p class="note">Ориентир: второй двор, красная вывеска.</p>
+      </div>
+      <div>
+        <form id="form" novalidate>
+          <h3>Запись на приём</h3>
+          <p class="fs">Оставьте заявку — мастер подтвердит время по телефону или в Telegram.</p>
+          <label for="fName">Имя</label>
+          <div class="fwrap" id="wName"><input id="fName" type="text" maxlength="40" placeholder="Как к вам обращаться"><span class="err">Укажите имя (не менее 2 букв).</span></div>
+          <label for="fPhone">Телефон</label>
+          <div class="fwrap" id="wPhone"><input id="fPhone" type="tel" maxlength="20" placeholder="+7 978 000-00-00"><span class="err">Укажите номер телефона (10–11 цифр).</span></div>
+          <label for="fService">Услуга</label>
+          <select id="fService"></select>
+          <label for="fWhen">Удобное время</label>
+          <input id="fWhen" type="text" maxlength="60" placeholder="Например: завтра после 17:00">
+          <label class="consent" id="wConsent"><input type="checkbox" id="fConsent"><span>Согласен на обработку персональных данных для связи по заявке.</span></label>
+          <button class="btn" type="submit">Отправить заявку</button>
+        </form>
+        <div class="ok" id="ok">
+          <h3 class="serif">Заявка сформирована</h3>
+          <p class="fs">Скопируйте текст и отправьте мастеру в Telegram либо позвоните по телефону.</p>
+          <div class="sum" id="sum"></div>
+          <div class="row">
+            <a class="btn" id="tgSend" href="#" target="_blank" rel="noopener">Открыть Telegram</a>
+            <button class="btn ghost" id="copyBtn" type="button">Скопировать текст</button>
+            <button class="btn ghost" id="againBtn" type="button">Новая заявка</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> Барбершоп «Консулъ» · Симферополь</span>
+    <span>Демонстрационная версия. Данные приведены для примера.</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+'use strict';
+/* CONFIG — меняй под клиента */
+var CONFIG={
+  name:'Консулъ', city:'Симферополь', address:'ул. Пушкина, 7',
+  phoneDisplay:'+7 (978) 000-07-07', phoneRaw:'79780000707',
+  telegram:'konsul_demo',
+  hoursText:'Пн–Сб 10:00–20:00, Вс 10:00–18:00',
+  hours:{weekday:[10,20],sunday:[10,18]},
+  services:[
+    {cat:'Стрижки',name:'Классическая стрижка',price:800},
+    {cat:'Стрижки',name:'Детская стрижка (5–12 лет)',price:600},
+    {cat:'Стрижки',name:'Стрижка fade / кроп',price:900},
+    {cat:'Бритьё и борода',name:'Моделирование бороды',price:600},
+    {cat:'Бритьё и борода',name:'Королевское бритьё',price:900},
+    {cat:'Бритьё и борода',name:'Стрижка + борода',price:1300},
+    {cat:'Уход',name:'Камуфляж седины',price:700},
+    {cat:'Уход',name:'Воск: уши / нос / брови',price:300}
+  ],
+  masters:[
+    {name:'Артур',role:'Старший мастер',yrs:'12 лет стажа'},
+    {name:'Рустем',role:'Стрижки fade и кроп',yrs:'7 лет стажа'},
+    {name:'Илья',role:'Моделирование бороды',yrs:'6 лет стажа'},
+    {name:'Осман',role:'Классика, бритьё опасной бритвой',yrs:'9 лет стажа'}
+  ],
+  reviews:[
+    {who:'Энвер С.',meta:'Стрижка и борода',text:'Посещаю барбершоп два года. Мастер учитывает пожелания по длине без лишних уточнений. Качество стрижки стабильное.'},
+    {who:'Дмитрий К.',meta:'Королевское бритьё',text:'Бритьё опасной бритвой выполнено аккуратно, с горячим полотенцем. Итоговая стоимость соответствовала озвученной заранее.'},
+    {who:'Марина Л.',meta:'Детская стрижка',text:'Ребёнок стригся спокойно, мастер нашёл подход. Результат аккуратный, буду обращаться снова.'},
+    {who:'Алексей П.',meta:'Стрижка fade',text:'Переходы выполнены ровно. В субботу пришлось немного подождать, несмотря на запись; в будни, вероятно, быстрее.'}
+  ]
+};
+var $=function(s){return document.querySelector(s)};
+var money=function(v){return v.toLocaleString('ru-RU')+' ₽'};
+var PHONE=String(CONFIG.phoneRaw).replace(/\D/g,'');
+var TG=/^[A-Za-z0-9_]{3,32}$/.test(CONFIG.telegram)?CONFIG.telegram:'';
+
+$('#telTop').href='tel:+'+PHONE; $('#telTop').textContent=CONFIG.phoneDisplay;
+$('#telInfo').href='tel:+'+PHONE; $('#telInfo').textContent=CONFIG.phoneDisplay;
+$('#tgTop').href=TG?'https://t.me/'+TG:'#';
+$('#addr').textContent=CONFIG.city+', '+CONFIG.address;
+$('#hours').textContent=CONFIG.hoursText;
+$('#mapLink').href='https://yandex.ru/maps/?text='+encodeURIComponent(CONFIG.city+', '+CONFIG.address);
+$('#yr').textContent=new Date().getFullYear();
+
+var pl=$('#priceList'), sel=$('#fService'), lastCat='';
+CONFIG.services.forEach(function(s,i){
+  if(s.cat!==lastCat){var h=document.createElement('h3');h.textContent=s.cat;pl.appendChild(h);lastCat=s.cat;}
+  var row=document.createElement('button');row.type='button';row.className='prow';
+  var n=document.createElement('span');n.className='n';n.textContent=s.name;
+  var dots=document.createElement('span');dots.className='dots';
+  var p=document.createElement('span');p.className='p';p.textContent=money(s.price);
+  row.appendChild(n);row.appendChild(dots);row.appendChild(p);
+  row.addEventListener('click',function(){sel.value=String(i);$('#visit').scrollIntoView({behavior:'smooth'});});
+  pl.appendChild(row);
+  var o=document.createElement('option');o.value=String(i);o.textContent=s.name+' — '+money(s.price);sel.appendChild(o);
+});
+
+var ml=$('#masterList');
+CONFIG.masters.forEach(function(m){
+  var r=document.createElement('div');r.className='mrow';
+  var ini=document.createElement('div');ini.className='ini';ini.textContent=m.name[0];
+  var mid=document.createElement('div');var b=document.createElement('b');b.textContent=m.name;
+  var role=document.createElement('div');role.className='role';role.textContent=m.role;
+  mid.appendChild(b);mid.appendChild(role);
+  var yrs=document.createElement('div');yrs.className='yrs';yrs.textContent=m.yrs;
+  r.appendChild(ini);r.appendChild(mid);r.appendChild(yrs);ml.appendChild(r);
+});
+
+var rl=$('#revList');
+CONFIG.reviews.forEach(function(r){
+  var d=document.createElement('div');d.className='rev';
+  var p=document.createElement('p');p.textContent='«'+r.text+'»';
+  var w=document.createElement('div');w.className='who';w.textContent=r.who;
+  var m=document.createElement('small');m.textContent=r.meta;
+  d.appendChild(p);d.appendChild(w);d.appendChild(m);rl.appendChild(d);
+});
+
+function openState(){
+  var n=new Date(),day=n.getDay(),h=n.getHours()+n.getMinutes()/60;
+  var r=day===0?CONFIG.hours.sunday:CONFIG.hours.weekday;
+  var el=$('#openState');
+  if(h>=r[0]&&h<r[1]){el.textContent='Сейчас открыто · до '+r[1]+':00';el.className='open yes';}
+  else{el.textContent='Сейчас закрыто · откроется в '+r[0]+':00';el.className='open no';}
+}
+openState();setInterval(openState,60000);
+
+if('IntersectionObserver' in window){
+  var links=Array.prototype.slice.call(document.querySelectorAll('#nav a[href^="#"]'));
+  var spy=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id);});}
+  });},{rootMargin:'-40% 0px -55% 0px'});
+  ['prices','masters','reviews','visit'].forEach(function(id){var s=document.getElementById(id);if(s)spy.observe(s);});
+}
+
+var form=$('#form'),ok=$('#ok'),sum=$('#sum'),last='';
+function normPhone(v){var d=String(v).replace(/\D/g,'');if(d.length===10)d='7'+d;else if(d.length===11&&d[0]==='8')d='7'+d.slice(1);return d;}
+form.addEventListener('submit',function(e){
+  e.preventDefault();
+  var name=$('#fName').value.trim(),phone=normPhone($('#fPhone').value),good=true;
+  $('#wName').classList.toggle('bad',name.length<2); if(name.length<2)good=false;
+  var phOk=phone.length===11&&phone[0]==='7'; $('#wPhone').classList.toggle('bad',!phOk); if(!phOk)good=false;
+  $('#wConsent').classList.toggle('bad',!$('#fConsent').checked); if(!$('#fConsent').checked)good=false;
+  if(!good)return;
+  var s=CONFIG.services[+sel.value];
+  var when=$('#fWhen').value.trim();
+  var rows=['Заявка — Барбершоп «'+CONFIG.name+'»','Имя: '+name,'Телефон: +'+phone,'Услуга: '+s.name+' ('+money(s.price)+')'];
+  if(when)rows.push('Удобное время: '+when);
+  last=rows.join('\n');
+  sum.textContent=last;
+  $('#tgSend').href=TG?'https://t.me/'+TG:'#';
+  form.style.display='none';ok.classList.add('show');
+});
+$('#copyBtn').addEventListener('click',function(){
+  function done(){$('#copyBtn').textContent='Скопировано';setTimeout(function(){$('#copyBtn').textContent='Скопировать текст'},1500);}
+  if(navigator.clipboard){navigator.clipboard.writeText(last).then(done).catch(function(){fallback();});}
+  else fallback();
+  function fallback(){var t=document.createElement('textarea');t.value=last;document.body.appendChild(t);t.select();try{document.execCommand('copy')}catch(e){}t.remove();done();}
+});
+$('#againBtn').addEventListener('click',function(){ok.classList.remove('show');form.style.display='';form.reset();});
+['fName','fPhone'].forEach(function(id){$('#'+id).addEventListener('input',function(){$('#'+id).closest('.fwrap').classList.remove('bad')});});
+$('#fConsent').addEventListener('change',function(){$('#wConsent').classList.remove('bad')});
+})();
+</script>
+</body>
+</html>
